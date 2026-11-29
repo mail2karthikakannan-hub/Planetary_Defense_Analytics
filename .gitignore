@@ -1,6 +1,5 @@
 ﻿*.csv
 !rf_feature_importance_da.csv
-model_diameter_rf.pkl
 __pycache__/
 .venv/
 .ipynb_checkpoints/

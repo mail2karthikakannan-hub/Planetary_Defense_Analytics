@@ -2,10 +2,10 @@ streamlit
 joblib
 numpy
 pandas
-scikit-learn
+scikit-learn==1.9.0
 matplotlib
 
 shap
 
-scikit-learn
+scikit-learn==1.9.0
 imbalanced-learn

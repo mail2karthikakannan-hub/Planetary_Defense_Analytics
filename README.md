@@ -47,7 +47,7 @@ Dataset File: pha_dataset.csv
 App Entrypoint: pha_streamlit_app.py  
 Saved Models Directory: models/ (serialized `.pkl` or `.joblib` models and preprocessing objects)  
 Deployment Target: Streamlit Community Cloud  
-Live App URL: `<your-streamlit-app-url>`  
+Live App URL: `https://planetarydefenseanalytics-ey26znappwef64jxkghkmva.streamlit.app/`  
 
 **Getting Started & Installation**
 
